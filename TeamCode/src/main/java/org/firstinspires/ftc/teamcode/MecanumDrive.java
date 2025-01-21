@@ -48,11 +48,15 @@ import org.firstinspires.ftc.teamcode.messages.PoseMessage;
 
 import java.lang.Math;
 import java.util.Arrays;
+import java.util.Collection;
 import java.util.LinkedList;
 import java.util.List;
 
 @Config
 public final class MecanumDrive {
+    public List<? extends DcMotorEx> leftMotors;
+    public List<? extends DcMotorEx> rightMotors;
+
     public static class Params {
         // IMU orientation
         // TODO: fill in these values based on
@@ -125,6 +129,8 @@ public final class MecanumDrive {
     public class DriveLocalizer implements Localizer {
         public final Encoder leftFront, leftBack, rightBack, rightFront;
         public final IMU imu;
+        public Collection<? extends Encoder> rightEncs;
+        public Collection<? extends Encoder> leftEncs;
 
         private int lastLeftFrontPos, lastLeftBackPos, lastRightBackPos, lastRightFrontPos;
         private Rotation2d lastHeading;
@@ -139,7 +145,7 @@ public final class MecanumDrive {
             imu = lazyImu.get();
 
             // TODO: reverse encoders if needed
-            //   leftFront.setDirection(DcMotorSimple.Direction.REVERSE);
+            //leftFront.setDirection(DcMotorSimple.Direction.REVERSE);
         }
 
         @Override
