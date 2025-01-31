@@ -31,7 +31,8 @@ public class Intake extends SubsystemBase {
     public void hold(){intake.set(-1);}
 
     public void suck(){
-       intake.set(-.65) ;
+       intake.set(-.75) ;
+       //-.65 1/25/2025 12:53PM
 
     }
 

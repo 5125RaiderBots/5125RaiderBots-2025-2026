@@ -46,10 +46,10 @@ public class Elbow extends SubsystemBase {
 
     public void intake(){
         if(mode){
-            elbow1.turnToAngle(252);
-            elbow2.turnToAngle(252);}
-        else{ elbow1.turnToAngle(258);
+            elbow1.turnToAngle(258);
             elbow2.turnToAngle(258);}
+        else{ elbow1.turnToAngle(262);
+            elbow2.turnToAngle(262);}
         //*248* 1/9/2025 2:51PM
     }
     public void score(){
